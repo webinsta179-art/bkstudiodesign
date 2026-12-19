@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          var desc = Object.getOwnPropertyDescriptor(window, 'fetch');
+          if (desc && desc.get && !desc.set && desc.configurable) {
+            var overrideFetch = null;
+            Object.defineProperty(window, 'fetch', {
+              configurable: true,
+              enumerable: desc.enumerable !== false,
+              get: function () {
+                return overrideFetch || desc.get.call(window);
+              },
+              set: function (fn) {
+                if (typeof fn === 'function') {
+                  overrideFetch = fn;
+                }
+              }
+            });
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <link rel="icon" type="image/png" href="/assets/aistudio/Premium_Gold_BK_Design_Studio_Logo_368bccb9.png" />
+    <title>BK Design Studio — Architecture, Kitchens &amp; Interiors Islamabad</title>
+    <meta
+      name="description"
+      content="BK Design Studio in Multi Gardens B-17, Islamabad delivers bespoke residential architecture, modular kitchens, wardrobes, gypsum ceilings, and turnkey interiors."
+    />
+    <meta property="og:title" content="BK Design Studio — Architecture, Kitchens &amp; Interiors Islamabad" />
+    <meta
+      property="og:description"
+      content="Custom residential architecture, modular kitchens, and complete interior solutions in Multi Gardens B-17, Islamabad &amp; Rawalpindi."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=IBM+Plex+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#EDF3FA] text-[#081B36] antialiased selection:bg-[#16429E] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

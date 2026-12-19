@@ -1,0 +1,6 @@
+{
+  "name": "BK Design Studio",
+  "description": "Personal residential architecture, bespoke interior design, and spatial planning studio in Multi Gardens B-17, Islamabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
